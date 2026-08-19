@@ -19,9 +19,9 @@ Running **[AethrDesign](https://cheviszhou.com/projects/aethrdesign)** — my de
 
 ## Stack
 
-**Build:** TypeScript · React · Next.js 16 (App Router, RSC) · Tailwind v4 · shadcn/ui · Zod · Motion · Drizzle
-**Design:** Figma (variables, semantic tokens, mode-aware primitives) · Framer
-**AI tooling:** Claude Code · Cursor · a 65-skill agentic pipeline
+- **Build:** TypeScript · React · Next.js 16 (App Router, RSC) · Tailwind v4 · shadcn/ui · Zod · Motion · Drizzle
+- **Design:** Figma (variables, semantic tokens, mode-aware primitives) · Framer
+- **AI tooling:** Claude Code · Cursor · a 65-skill agentic pipeline
 
 ## Education
 
