@@ -28,10 +28,8 @@ Running **[AethrDesign](https://cheviszhou.com/projects/aethrdesign)** — my de
 - **M.A. Psychology, Human Factors & Applied Cognition** — George Mason University (2021–2023)
 - **B.Eng. Microelectronic Science & Engineering** — SUSTech (2016–2021)
 
-Three degrees, one thread: STEM engineering → cognitive psychology → systems computing. That's where the design-engineer bridge comes from.
+Two degrees, one thread: STEM engineering → cognitive psychology. That's where the design-engineer bridge comes from.
 
 ## Open source
 
 Publishing the [Claude Code skills](https://github.com/Chevis-Zhou/agent-skills) I use daily — 13 of the 65 in my working set are open — plus notes on the skill system architecture: trigger routing, skill chaining, model/effort selection per phase.
-
-English · Chinese (native bilingual)
