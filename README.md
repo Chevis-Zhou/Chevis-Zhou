@@ -16,7 +16,6 @@ Running **[AethrDesign](https://cheviszhou.com/projects/aethrdesign)** — my de
 
 - **[Treevah](https://cheviszhou.com/projects/treevah)** — DesignOps. Redesigned core navigation for an AI file-management SaaS (3-pane model, 15+ rounds of user testing), then led the four-person design-system team behind the 80+ components engineering actually adopted.
 - **[Solara](https://cheviszhou.com/projects/solara-webproduct)** — visual design and the system underneath it. Owned the documentation portal and marketing site for an open-source Python web framework, on a 100+ component Figma library with 49 semantic color variables across 27 mode-aware primitives — through the framework's steepest growth, 170k monthly downloads.
-- **[Entagile](https://cheviszhou.com/projects/entagile)** — credibility research. Hired for a human-factors research background to find out what makes a staffing firm read as credible to candidates and employers, then to design the site around the answer. Taught myself Framer along the way and asked to build it too.
 
 ## Stack
 
@@ -26,7 +25,6 @@ Running **[AethrDesign](https://cheviszhou.com/projects/aethrdesign)** — my de
 
 ## Education
 
-- **M.S. Information Studies** — Trine University (2024–2026, in progress)
 - **M.A. Psychology, Human Factors & Applied Cognition** — George Mason University (2021–2023)
 - **B.Eng. Microelectronic Science & Engineering** — SUSTech (2016–2021)
 
