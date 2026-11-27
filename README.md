@@ -8,20 +8,20 @@ Design engineer. I build the system a product gets made with, then ship it in pr
 
 ## Now
 
-**Forward-deployed at [Arca Wealth](https://cheviszhou.com/projects/aethrdesign)** (Aug 2026–present) — a design-engineering seat on the growth pod at a Series A fiduciary wealth manager, working assigned tickets in their codebase alongside their own designers and engineers. Shipped so far: a hero load-order fix gated on image decode and font readiness, and a site-wide type consolidation that took 248 typography permutations down to 17 semantic styles across 3,711 references.
+**Forward-deployed at [Arca Wealth](https://cheviszhou.com/projects/aethrdesign)** (Aug 2026–present) — a design-engineering seat on the growth pod at a Series A fiduciary wealth manager, working assigned tickets in their codebase alongside their own designers and engineers. Shipped so far includes a hero load-order fix gated on image decode and font readiness.
 
-Running **[AethrDesign](https://cheviszhou.com/projects/aethrdesign)** — my design practice, shipping AI web apps and code-synced component systems for startups and small teams since Aug 2025. Nineteen engagements at one to four weeks each, down from about twelve, on a 284-line machine-readable spec with dual review gates.
+Running **[Aethr Design](https://cheviszhou.com/projects/aethrdesign)** — my studio for bespoke design and engineering of client websites, since Aug 2025. The pipeline behind all nineteen client sites is now packaged as [TasteLed](https://tasteled.com): three to four weeks per build, down from about twelve, on a 284-line machine-readable spec with two human approval gates.
 
 ## Selected work
 
-- **[Treevah](https://cheviszhou.com/projects/treevah)** — DesignOps. Redesigned core navigation for an AI file-management SaaS (3-pane model, 15+ rounds of user testing), then led the four-person design-system team behind the 80+ components engineering actually adopted.
-- **[Solara](https://cheviszhou.com/projects/solara-webproduct)** — visual design and the system underneath it. Owned the documentation portal and marketing site for an open-source Python web framework, on a 100+ component Figma library with 49 semantic color variables across 27 mode-aware primitives — through the framework's steepest growth, 170k monthly downloads.
+- **[Treevah](https://cheviszhou.com/projects/treevah)** — DesignOps. Rebuilt the inherited three panes of a cloud file manager with tabs, shipped in Cloud Alpha (Apr 2025) after 15+ rounds of usability testing, then led the four-person design-system team behind the 80+ components engineering actually adopted.
+- **[Solara](https://cheviszhou.com/projects/solara-webproduct)** — visual design and the system underneath it. Led visual design of the documentation and marketing site for an open-source Python web framework, on a 100+ component Figma library with 49 semantic color variables across 27 mode-aware primitives — through the framework's steepest growth, 170k monthly downloads.
 
 ## Stack
 
-- **Build:** TypeScript · React · Next.js 16 (App Router, RSC) · Tailwind v4 · shadcn/ui · Zod · Motion · Drizzle
+- **Build:** TypeScript · React · Next.js 16 (App Router, RSC) · Tailwind v4 · Zod · Motion
 - **Design:** Figma (variables, semantic tokens, mode-aware primitives) · Framer
-- **AI tooling:** Claude Code · Cursor · a 65-skill agentic pipeline
+- **AI tooling:** Claude Code · Cursor · a 56-skill agentic pipeline
 
 ## Education
 
@@ -32,4 +32,4 @@ Two degrees, one thread: STEM engineering → cognitive psychology. That's where
 
 ## Open source
 
-Publishing the [Claude Code skills](https://github.com/Chevis-Zhou/agent-skills) I use daily — 13 of the 65 in my working set are open — plus notes on the skill system architecture: trigger routing, skill chaining, model/effort selection per phase.
+Publishing the [Claude Code skills](https://github.com/Chevis-Zhou/agent-skills) I use daily — 14 of them are open — plus notes on the skill system architecture: trigger routing, skill chaining, model/effort selection per phase.
